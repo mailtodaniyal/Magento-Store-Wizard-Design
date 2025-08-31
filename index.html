@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magento Store Wizard | Corefinity</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wizard-container">
+        <div class="wizard-header">
+            <h1>Magento Store Wizard</h1>
+            <p>Configure your Magento store step by step. You can always go back to change your selections.</p>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 25%;"></div>
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number"></div>
+                    <div class="step-label">Modules</div>
+                </div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number"></div>
+                    <div class="step-label">Styles</div>
+                </div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number"></div>
+                    <div class="step-label">Content</div>
+                </div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-number"></div>
+                    <div class="step-label">Payment</div>
+                </div>
+                <div class="progress-step" data-step="5">
+                    <div class="step-number"></div>
+                    <div class="step-label">Review</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="wizard-content">
+            <!-- Step 1: Modules -->
+            <div class="wizard-step active" data-step="1">
+                <h2 class="step-title"><i class="fas fa-cubes"></i> Select Modules</h2>
+                <p class="form-text">Choose the modules you want to include in your Magento store. You can always add more later.</p>
+                
+                <div class="card-grid">
+                    <div class="module-card selected" data-module="catalog">
+                        <div class="module-header">
+                            <h3 class="module-title"><i class="fas fa-box-open"></i> Catalog Management</h3>
+                            <p class="module-description">Manage your products, categories, and inventory</p>
+                        </div>
+                        <div class="module-body">
+                            <ul class="module-features">
+                                <li>Unlimited products and categories</li>
+                                <li>Advanced inventory management</li>
+                                <li>Product variations and attributes</li>
+                                <li>Bulk import/export</li>
+                            </ul>
+                        </div>
+                        <div class="module-footer">
+                            <span class="module-price">$199/month</span>
+                            <button class="btn btn-outline btn-sm">Details</button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-card" data-module="checkout">
+                        <div class="module-header">
+                            <h3 class="module-title"><i class="fas fa-shopping-cart"></i> Checkout</h3>
+                            <p class="module-description">Streamlined checkout process</p>
+                        </div>
+                        <div class="module-body">
+                            <ul class="module-features">
+                                <li>One-page checkout</li>
+                                <li>Guest checkout option</li>
+                                <li>Multiple payment methods</li>
+                                <li>Shipping calculator</li>
+                            </ul>
+                        </div>
+                        <div class="module-footer">
+                            <span class="module-price">$149/month</span>
+                            <button class="btn btn-outline btn-sm">Details</button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-card" data-module="marketing">
+                        <div class="module-header">
+                            <h3 class="module-title"><i class="fas fa-bullhorn"></i> Marketing Suite</h3>
+                            <p class="module-description">Boost your sales with marketing tools</p>
+                        </div>
+                        <div class="module-body">
+                            <ul class="module-features">
+                                <li>Email campaigns</li>
+                                <li>Discounts and promotions</li>
+                                <li>Customer segmentation</li>
+                                <li>Abandoned cart recovery</li>
+                            </ul>
+                        </div>
+                        <div class="module-footer">
+                            <span class="module-price">$249/month</span>
+                            <button class="btn btn-outline btn-sm">Details</button>
+                        </div>
+                    </div>
+                    
+                    <div class="module-card" data-module="analytics">
+                        <div class="module-header">
+                            <h3 class="module-title"><i class="fas fa-chart-line"></i> Analytics</h3>
+                            <p class="module-description">Understand your store performance</p>
+                        </div>
+                        <div class="module-body">
+                            <ul class="module-features">
+                                <li>Sales reports</li>
+                                <li>Customer behavior</li>
+                                <li>Product performance</li>
+                                <li>Custom dashboards</li>
+                            </ul>
+                        </div>
+                        <div class="module-footer">
+                            <span class="module-price">$179/month</span>
+                            <button class="btn btn-outline btn-sm">Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="support-plan" class="checkbox-input" checked>
+                        <label for="support-plan" class="checkbox-label">Include 24/7 Premium Support Plan (+$99/month)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="security-pack" class="checkbox-input">
+                        <label for="security-pack" class="checkbox-label">Add Advanced Security Package (+$149/month)</label>
+                    </div>
+                </div>
+                
+                <div class="wizard-footer">
+                    <button class="btn btn-outline" disabled>
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="btn btn-primary next-step">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Step 2: Styles -->
+            <div class="wizard-step" data-step="2">
+                <h2 class="step-title"><i class="fas fa-palette"></i> Store Style</h2>
+                <p class="form-text">Customize the look and feel of your Magento store</p>
+                
+                <div class="form-group">
+                    <label class="form-label">Theme Style</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" name="theme-style" id="theme-modern" class="radio-input" checked>
+                            <label for="theme-modern" class="radio-label">
+                                <i class="fas fa-desktop radio-icon"></i>
+                                <h4 class="radio-title">Modern</h4>
+                                <p class="radio-description">Clean, minimalist design with ample white space</p>
+                            </label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" name="theme-style" id="theme-classic" class="radio-input">
+                            <label for="theme-classic" class="radio-label">
+                                <i class="fas fa-gem radio-icon"></i>
+                                <h4 class="radio-title">Classic</h4>
+                                <p class="radio-description">Traditional e-commerce layout with rich elements</p>
+                            </label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" name="theme-style" id="theme-bold" class="radio-input">
+                            <label for="theme-bold" class="radio-label">
+                                <i class="fas fa-bold radio-icon"></i>
+                                <h4 class="radio-title">Bold</h4>
+                                <p class="radio-description">Vibrant colors and striking typography</p>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Primary Color</label>
+                    <div class="color-picker">
+                        <div class="color-option selected" style="background-color: #0072CE;" data-color="#0072CE"></div>
+                        <div class="color-option" style="background-color: #FF6C2C;" data-color="#FF6C2C"></div>
+                        <div class="color-option" style="background-color: #002F5F;" data-color="#002F5F"></div>
+                        <div class="color-option" style="background-color: #28A745;" data-color="#28A745"></div>
+                        <div class="color-option" style="background-color: #6F42C1;" data-color="#6F42C1"></div>
+                        <div class="color-option" style="background-color: #D63384;" data-color="#D63384"></div>
+                        <div class="color-option" style="background-color: #FD7E14;" data-color="#FD7E14"></div>
+                        <div class="color-option" style="background-color: #20C997;" data-color="#20C997"></div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="font-family" class="form-label">Font Family</label>
+                    <select id="font-family" class="form-control">
+                        <option value="Poppins">Poppins (Modern)</option>
+                        <option value="Roboto">Roboto (Clean)</option>
+                        <option value="Montserrat">Montserrat (Elegant)</option>
+                        <option value="Open Sans">Open Sans (Neutral)</option>
+                        <option value="Playfair Display">Playfair Display (Classic)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="layout-style" class="form-label">Layout Style</label>
+                    <select id="layout-style" class="form-control">
+                        <option value="boxed">Boxed (with background)</option>
+                        <option value="full-width" selected>Full Width</option>
+                        <option value="framed">Framed (with border)</option>
+                    </select>
+                </div>
+                
+                <div class="wizard-footer">
+                    <button class="btn btn-outline prev-step">
+                        <i class="fas fa-arrow-left"></i> Back
+                    </button>
+                    <button class="btn btn-primary next-step">
+                        Next <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
